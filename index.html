@@ -1,0 +1,39 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Will You Be My Valentine?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <div class="bg-hearts" aria-hidden="true"></div>
+
+  <main class="page">
+    <section class="card" aria-live="polite">
+      <h1>Will You Be My Valentine? 💖</h1>
+      <p class="message">Every moment with you feels like a love song. Want to make this day even sweeter?</p>
+
+      <div class="actions">
+        <button class="btn yes" id="yesBtn" type="button">Yes 💕</button>
+        <button class="btn no" id="noBtn" type="button">No 💔</button>
+      </div>
+
+      <div class="result" id="result" hidden>
+        <span class="result-text">Yay! You just made my day 🧡</span>
+      </div>
+      <div class="teddy-pop" id="teddyPop" aria-hidden="true">
+        <span class="teddy">🧸</span>
+      </div>
+    </section>
+
+    <div class="heart-burst" id="heartBurst" aria-hidden="true"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
